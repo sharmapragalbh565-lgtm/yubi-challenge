@@ -9,7 +9,7 @@ A deterministic, high-throughput fixed-income pricing engine engineered with **H
 The single command below builds the reproducible Docker container (with strictly pinned dependencies), runs the entire 17-test automated verification suite (`pytest -v`), prices the diverse sample bond portfolio offline, exports pure JSON output, and executes a 2,000-bond parallel throughput benchmark in **~15 seconds** (100% offline):
 
 ```bash
-docker build -t yubi-bond-engine . && docker run --rm --network none yubi-bond-engine
+docker build -t yubi-bond-engine .; if ($?) { docker run --rm --network none yubi-bond-engine }
 ```
 
 ---
