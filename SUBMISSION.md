@@ -2,7 +2,7 @@
 **Candidate Name:** Pragalbh Sharma  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE11286  
 **GitHub Repository Link:** https://github.com/sharmapragalbh565-lgtm/yubi-challenge  
-**Target Commit Hash:** [Exact 7-to-40 character Git Commit SHA]  
+**Target Commit Hash:** 3cbc63da4d844e5de9ce8d91bd77cca31c60fd21  
 
 ---
 
