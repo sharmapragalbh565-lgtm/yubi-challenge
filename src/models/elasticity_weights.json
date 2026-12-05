@@ -1,0 +1,30 @@
+{
+  "model_type": "RidgeCV_Folded_Linear",
+  "features": [
+    "curve_level_pct",
+    "curve_slope_pct",
+    "curve_curvature_pct",
+    "rate_vol_3m_pct",
+    "modified_duration",
+    "bid_ask_spread_bps",
+    "coupon_rate_pct"
+  ],
+  "weights": [
+    -0.03125695721522743,
+    -0.08013341262709421,
+    0.0022001150367751904,
+    0.18104407953657425,
+    -0.14004138484302647,
+    0.004498205205575251,
+    0.0003881375431563737
+  ],
+  "bias": -0.3476070998927827,
+  "invariant_max_elasticity": -0.05,
+  "metrics": {
+    "r2": 0.99686,
+    "mae": 0.04028,
+    "rmse": 0.05025,
+    "best_alpha": 0.059636,
+    "sklearn_numpy_max_diff": 8.881784197001252e-16
+  }
+}
